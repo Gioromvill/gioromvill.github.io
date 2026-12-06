@@ -1,0 +1,55 @@
+/* ENFOCA · web de privacidad y soporte. Colores y letra del sistema «Visor» de la app (negro oliva, texto hueso, lima). */
+@font-face { font-family: "Archivo"; src: url("archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+:root { --fondo: #0b0c09; --capa: #11130d; --linea: #2a2f20; --texto: #f1f4e8; --texto-2: #bdc1ae; --texto-3: #8e937e; --lima: #d4ff3f; --tinta: #141809; color-scheme: dark; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 17px/1.62 "Archivo", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
+.pagina { max-width: 680px; margin: 0 auto; padding: 28px 20px 72px; }
+
+nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid var(--linea); }
+.marca { display: inline-flex; align-items: center; gap: 10px; color: var(--texto); text-decoration: none; font-weight: 820; font-stretch: 116%; font-size: 19px; letter-spacing: .01em; }
+.marca svg { width: 26px; height: 26px; flex: none; }
+.marca b { color: var(--lima); font-weight: 820; }
+.enlaces { display: flex; gap: 18px; }
+.enlaces a { color: var(--texto-2); text-decoration: none; font-size: 15px; padding: 6px 0; }
+.enlaces a:hover { color: var(--texto); }
+.enlaces a[aria-current="page"] { color: var(--lima); }
+
+h1 { font-size: clamp(32px, 7.5vw, 46px); line-height: 1.08; font-weight: 820; font-stretch: 116%; letter-spacing: -.012em; margin: 44px 0 10px; text-wrap: balance; }
+.fecha { color: var(--texto-3); font-size: 14px; margin: 0 0 28px; font-stretch: 90%; }
+h2 { font-size: 20px; line-height: 1.3; font-weight: 720; font-stretch: 104%; margin: 38px 0 8px; }
+p, li { color: var(--texto-2); }
+ul { padding-left: 20px; }
+li { margin: 6px 0; }
+strong { color: var(--texto); font-weight: 650; }
+a { color: var(--lima); text-underline-offset: 3px; }
+
+.resumen { background: var(--capa); border: 1px solid var(--linea); border-radius: 16px; padding: 18px 20px; margin: 0 0 8px; }
+.resumen p { color: var(--texto); margin: 0; }
+
+.portada { padding: 56px 0 8px; }
+.portada .icono { width: 88px; height: 88px; border-radius: 20px; display: block; margin-bottom: 26px; }
+.portada h1 { margin-top: 0; }
+.entradilla { font-size: 19px; color: var(--texto-2); max-width: 32em; }
+.pronto { display: inline-block; margin: 6px 0 34px; padding: 7px 14px; border: 1px solid var(--linea); border-radius: 999px; color: var(--texto-2); font-size: 14px; }
+.tarjetas { display: grid; gap: 12px; }
+.tarjeta { display: block; padding: 18px 20px; background: var(--capa); border: 1px solid var(--linea); border-radius: 16px; color: var(--texto); text-decoration: none; }
+.tarjeta b { display: block; font-size: 18px; font-weight: 700; }
+.tarjeta span { color: var(--texto-2); font-size: 15px; }
+.tarjeta:hover { border-color: #3a4029; }
+
+.faq details { border-top: 1px solid var(--linea); padding: 14px 0; }
+.faq details:last-child { border-bottom: 1px solid var(--linea); }
+.faq summary { cursor: pointer; font-weight: 650; color: var(--texto); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--lima); font-weight: 400; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 10px 0 0; }
+
+.contacto { display: inline-block; margin: 4px 0 8px; background: var(--lima); color: var(--tinta); padding: 14px 22px; border-radius: 14px; font-weight: 720; text-decoration: none; }
+.contacto:active { transform: translateY(1px); }
+
+footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--linea); color: var(--texto-3); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+footer a { color: var(--texto-3); }
+
+@media (prefers-reduced-motion: no-preference) { .tarjeta, .enlaces a { transition: color .15s, border-color .15s; } }
