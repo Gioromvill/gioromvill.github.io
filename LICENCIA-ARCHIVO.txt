@@ -1,4 +1,4 @@
-Fuente de la app ENFOCA (incluida para que funcione sin internet).
+Fuente de la app FOKAVI (incluida para que funcione sin internet).
 - archivo.woff2  Archivo (variable: anchura 62–125 y peso 100–900, juego latino), de Omnibus-Type. Licencia SIL Open Font License 1.1.
   Titulares en ancho expandido (como la rotulación de los cuerpos de cámara), texto en ancho normal y datos en estrecho con cifras tabulares (como la pantallita superior de una cámara).
 Origen: Google Fonts (fonts.gstatic.com), descargada el 5-12-2026. Proyecto: https://github.com/Omnibus-Type/Archivo

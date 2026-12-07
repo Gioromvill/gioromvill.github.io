@@ -1,4 +1,4 @@
-/* ENFOCA · web de privacidad y soporte. Colores y letra del sistema «Visor» de la app (negro oliva, texto hueso, lima). */
+/* FOKAVI · web de privacidad y soporte. Colores y letra del sistema «Visor» de la app (negro oliva, texto hueso, lima). */
 @font-face { font-family: "Archivo"; src: url("archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 :root { --fondo: #0b0c09; --capa: #11130d; --linea: #2a2f20; --texto: #f1f4e8; --texto-2: #bdc1ae; --texto-3: #8e937e; --lima: #d4ff3f; --tinta: #141809; color-scheme: dark; }
 * { box-sizing: border-box; }
